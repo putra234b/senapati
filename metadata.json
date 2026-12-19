@@ -1,0 +1,6 @@
+{
+  "name": "Senapati Coffee & Space",
+  "description": "Digital menu, ordering experience, and cafe management dashboard for Senapati Coffee & Space, Jl. Ir. Juanda No. 68-60, Rangkasbitung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
